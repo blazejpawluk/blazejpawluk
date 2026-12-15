@@ -8,6 +8,12 @@
   - [HoloClinic](https://harmoniaswiadomosci.org.pl): React + Django + PostgreSQL, group project.
   - [Gamma Trans & Spedition](https://gammatrans.pl): HTML + Tailwind, static website for company.
   - [Report app for bakery](https://github.com/blazejpawluk/julka).
+- Technologies:
+  - Programming languages: C, C++, Java, JavaScript / TypeScript, Python (+ basics of Rust, Go, C#, Haskell, Ada, Julia).
+  - Frontend: React, HTML, CSS, Tailwind.
+  - Backend: Node.js, Django, REST API.
+  - Databases: PostgreSQL, MariaDB, SQLite, MongoDB.
+  - Embedded systems
 - How to reach me:
   - [LinkedIn](https://www.linkedin.com/in/błażej-pawluk-67831132a/)
   - email: bpawluk05@gmail.com
