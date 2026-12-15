@@ -3,14 +3,14 @@
 
 - I’m currently working on:
   - Building and maintaing [lissagym.pl](https://lissagym.pl): React + Node.js on Cloudflare Workers/D1.
-  - Thesis: [Self-driving platform for scanning interiors](praca_inzynierska): mobile robot, Arduino UNO + ESP32-CAM.
+  - Thesis: [Self-driving platform for scanning interiors](https://github.com/blazejpawluk/praca_inzynierska): mobile robot, Arduino UNO + ESP32-CAM.
 - My other selected projects:
   - [HoloClinic](https://harmoniaswiadomosci.org.pl): React + Django + PostgreSQL, group project.
   - [Gamma Trans & Spedition](https://gammatrans.pl): HTML + Tailwind, static website for company.
-  - [Report app for bakery](julka).
+  - [Report app for bakery](https://github.com/blazejpawluk/julka).
 - How to reach me:
   - [LinkedIn](https://www.linkedin.com/in/błażej-pawluk-67831132a/)
-  - [email](bpawluk05@gmail.com)
+  - email: bpawluk05@gmail.com
 
 
 <!--
