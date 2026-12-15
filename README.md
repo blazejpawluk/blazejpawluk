@@ -16,7 +16,7 @@
   - Embedded systems
 - How to reach me:
   - [LinkedIn](https://www.linkedin.com/in/błażej-pawluk-67831132a/)
-  - email: bpawluk05@gmail.com
+  - bpawluk05@gmail.com
 
 
 <!--
